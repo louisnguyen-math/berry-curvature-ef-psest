@@ -1,0 +1,16 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{amsmath,amssymb,tikz}
+\begin{document}
+\definecolor{cE}{HTML}{1F5FA8}\definecolor{cP}{HTML}{C2571A}\definecolor{cW}{HTML}{6A2C91}\definecolor{cO}{HTML}{E07A1F}\definecolor{cY}{HTML}{F6D55C}
+\begin{tikzpicture}[font=\small]
+\node at (-4.3,0) {\includegraphics[height=5.1cm]{img/cone0_t.png}};
+\node at (4.3,-.2) {\includegraphics[width=7.4cm]{img/cone_B_t.png}};
+\node at (-4.3,-6.1) {\includegraphics[width=7.4cm]{img/cone_da_t.png}};
+\node at (4.3,-6.1) {\includegraphics[width=7.4cm]{img/cone_lag_t.png}};
+\node[anchor=west] at (-8.3,2.75) {\textbf{a)}\ \ two electronic energies};
+\node[anchor=west,text=cE] at (0.4,2.75) {\textcolor{black}{\textbf{b)}}\ \ Berry curvature $B_{xy}$};
+\node[anchor=west,text=cP] at (-8.3,-3.6) {\textcolor{black}{\textbf{c)}}\ \ carried by $\hat\Gamma$};
+\node[anchor=west,text=cW] at (0.4,-3.6) {\textcolor{black}{\textbf{d)}}\ \ electronic lag};
+\node[inner sep=0] at (8.45,-3.1) {\includegraphics[width=.18cm,height=3cm]{img/bar.png}};
+\foreach \y/\l in {-1.82/{1.2},-3.1/0,-4.38/{-1.2}} \node[anchor=west,font=\scriptsize,inner sep=1.5pt] at (8.55,\y) {$\l$};
+\end{tikzpicture}\end{document}

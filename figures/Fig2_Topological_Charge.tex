@@ -1,0 +1,25 @@
+\documentclass[border=2pt]{standalone}
+\usepackage{amsmath,amssymb,tikz}
+\begin{document}
+\definecolor{cE}{HTML}{1F5FA8}\definecolor{cP}{HTML}{C2571A}\definecolor{cW}{HTML}{6A2C91}
+\begin{tikzpicture}[font=\small]
+\node at (-4.4,0) {\includegraphics[width=8.2cm]{img/a_w.png}};
+\node at (4.4,0) {\includegraphics[width=8.2cm]{img/b_w.png}};
+\node[anchor=west] at (-8.6,4.15) {\textbf{a)}\ \ Born--Oppenheimer level};
+\node[anchor=west] at (0.3,4.15) {\textbf{b)}\ \ Exact state};
+\node at (-4.4,-4.2) {every line ends on the crossing:\ \ $\displaystyle\oint_S\mathcal B=-2\pi\hbar$};
+\node at (4.4,-4.2) {every line turns back:\ \ $\displaystyle\oint_S\mathcal B=0$};
+\node[anchor=west] at (-8.6,-5.35) {\textbf{c)}};
+\foreach \n/\x/\t/\c/\v in {0/-6.55/{Berry curvature $\mathcal B$}/cE/{$-1$},1/-2.35/{carried by $\hat\Gamma$, $da$}/cP/{$0$},2/1.85/{electronic lag}/cW/{$-0.28$},3/6.05/{curl of $\hat\Gamma$}/cW/{$-0.72$}}{
+ \node at (\x,-7.6) {\includegraphics[width=3.35cm]{img/c\n_w.png}};
+ \node[text=\c,anchor=base] at (\x,-5.6) {\t};
+ \node[anchor=base,font=\normalsize] at (\x,-9.85) {\v};}
+\foreach \x/\s in {-4.45/=,-0.25/+,3.95/+}{\node[font=\Large] at (\x,-7.6) {$\s$};\node[anchor=base,font=\normalsize] at (\x,-9.85) {$\s$};}
+\draw[cW,line width=.8pt] (0.3,-10.1) -- (7.6,-10.1);
+\node[text=cW,anchor=base] at (3.95,-10.55) {missing curvature $\Omega$ carries the whole charge};
+\node[anchor=base west,font=\footnotesize] at (-8.5,-10.55) {numbers: flux divided by $2\pi\hbar$};
+\node[inner sep=0] at (8.2,-7.6) {\includegraphics[width=.16cm,height=2.6cm]{img/bar.png}};
+\foreach \y/\l in {-6.47/1,-7.6/0,-8.73/{-1}} \node[anchor=west,font=\scriptsize,inner sep=1.5pt] at (8.28,\y) {$\l$};
+\node[font=\scriptsize] at (8.2,-6.05) {$\hbar/r^2$};
+\end{tikzpicture}
+\end{document}

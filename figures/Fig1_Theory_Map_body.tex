@@ -1,0 +1,31 @@
+\begin{tikzpicture}[font=\small,>={Stealth[length=2.6mm]},
+ bx/.style={draw=black,line width=0.6pt,fill=white,align=flush center,inner sep=5pt},
+ hd/.style={font=\small,align=center},
+ ar/.style={->,line width=0.8pt}]
+\definecolor{cE}{HTML}{1F5FA8}\definecolor{cP}{HTML}{C2571A}\definecolor{cW}{HTML}{6A2C91}
+% frames
+\draw[line width=0.8pt,fill=cE!4] (-8.6,0.7) rectangle (0,-5.55);
+\draw[line width=0.8pt,fill=cP!4] (0,0.7) rectangle (8.6,-5.55);
+\draw[line width=1.5pt,draw=cW,fill=cW!5] (-8.6,-6.35) rectangle (8.6,-11.7);
+\node[hd,text=cE] at (-4.3,0.05) {\textbf{\strut Exact factorization}\\[-1pt] {\normalfont\small\strut(Gross and co-workers)}};
+\node[hd,text=cP] at (4.3,0.05) {\textbf{\strut Phase-space electronic structure theory}\\[-1pt] {\normalfont\small\strut(Subotnik and co-workers)}};
+% left tree
+\node[bx] (e0) at (-4.3,-1.6) {\parbox[t][1.5cm][t]{6.1cm}{\centering\strut Quantum nuclei, $\Psi=\chi\,\phi$\strut\\[9pt] \strut\smash{$\displaystyle i\hbar\,\partial_t\chi=\Big[\sum_i\tfrac{(-i\hbar\partial_i+A_i)^2}{2M_i}+\epsilon\Big]\chi$}}};
+\node[bx] (e1) at (-6.4,-4.35) {\parbox[t][1.45cm][t]{3.55cm}{\centering\strut \emph{Actual} change\strut\\ \strut of the electrons\strut\\[5pt] \strut\smash{$A_i=\langle\phi|{-i\hbar}\,\textcolor{cE}{\partial_i\phi}\rangle$}}};
+\node[bx] (e2) at (-2.2,-4.35) {\parbox[t][1.45cm][t]{3.55cm}{\centering\strut Berry curvature\strut\\ \strut of the exact state\strut\\[5pt] \strut\smash{$\textcolor{cE}{B_{ij}}=\partial_iA_j-\partial_jA_i$}}};
+% right tree
+\node[bx] (p0) at (4.3,-1.6) {\parbox[t][1.5cm][t]{6.1cm}{\centering\strut Classical nuclei, $(R_i,P_i)$\strut\\[9pt] \strut\smash{$\displaystyle \hat H_{PS}=\sum_i\tfrac{(P_i-i\hbar\hat\Gamma_i)^2}{2M_i}+\hat H_{\rm el}\vphantom{\Big[}$}}};
+\node[bx] (p2) at (2.2,-4.35) {\parbox[t][1.45cm][t]{3.55cm}{\centering\strut Curvature\strut\\ \strut carried by \smash{$\hat\Gamma$}\strut\\[5pt] \strut\smash{$\textcolor{cP}{(da)_{ij}}=\partial_ia_j-\partial_ja_i$}}};
+\node[bx] (p1) at (6.4,-4.35) {\parbox[t][1.45cm][t]{3.55cm}{\centering\strut \emph{Prescribed} change\strut\\ \strut of the electrons\strut\\[5pt] \strut\smash{$a_i=\langle\phi|{-i\hbar}\,\textcolor{cP}{\hat\Gamma_i\phi}\rangle$}}};
+\foreach \a/\b in {e0/e1,e0/e2,p0/p1,p0/p2} \draw[ar] (\a.south -| {$(\a)!0.45!(\b)$}) -- (\b.north);
+% resolution
+\node[hd,text=cW] at (0,-6.85) {\textbf{Resolution}\ \ {\normalfont\small(this work)}};
+\node[bx,text width=6.1cm,draw=cW,line width=1.1pt] (w0) at (0,-7.75) {Missing curvature\\[4pt] {\normalsize$\textcolor{cW}{\Omega_{ij}}=\textcolor{cE}{B_{ij}}-\textcolor{cP}{(da)_{ij}}$}};
+\node[bx] (w1) at (-4.3,-10.45) {\parbox[t][1.15cm][t]{6.1cm}{\centering\strut Electronic lag: actual minus prescribed\strut\\[6pt] \strut\smash{$2\hbar\,\mathrm{Im}\langle D_i^{\perp}\phi|D_j^{\perp}\phi\rangle,\quad D_i=\textcolor{cE}{\partial_i}-\textcolor{cP}{\hat\Gamma_i}$}}};
+\node[bx] (w2) at (4.3,-10.45) {\parbox[t][1.15cm][t]{6.1cm}{\centering\strut Curl of \smash{$\hat\Gamma$}\strut\\[6pt] \strut\smash{$i\hbar\langle\hat F_{ij}\rangle,\quad \hat F_{ij}=\partial_i\hat\Gamma_j-\partial_j\hat\Gamma_i-[\hat\Gamma_i,\hat\Gamma_j]$}}};
+\draw[ar,draw=cE,line width=1.1pt] (e2.south) -- (w0.north -| -2.2,0);
+\draw[ar,draw=cP,line width=1.1pt] (p2.south) -- (w0.north -| 2.2,0);
+\draw[ar] (w0.south -| -1.8,0) -- (w1.north -| -3.2,0);
+\draw[ar] (w0.south -| 1.8,0) -- (w2.north -| 3.2,0);
+\node at (0,-10.45) {\Large$+$};
+\end{tikzpicture}
