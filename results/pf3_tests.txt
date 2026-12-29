@@ -1,0 +1,16 @@
+zeta [[0.6315, 0.7293], [-0.7293, 0.4433]] nuc [[0.3002, 0.3502], [-0.3502, 0.216]] el [[-0.31, -0.3471], [0.3471, -0.1523]]
+mix -20 deg zeta 0.6095 g -0.0019
+mix -10 deg zeta 0.6258 g -0.0121
+mix -5 deg zeta 0.6301 g -0.0146
+mix -2 deg zeta 0.6313 g -0.0154
+mix 0 deg zeta 0.6315 g -0.0155
+mix 2 deg zeta 0.6313 g -0.0154
+mix 5 deg zeta 0.6301 g -0.0146
+mix 10 deg zeta 0.6258 g -0.0121
+mix 20 deg zeta 0.6095 g -0.0019
+XC lda,vwn el -0.4837 g -0.0083
+XC pbe el -0.4840 g -0.0086
+XC blyp el -0.4840 g -0.0086
+XC b3lyp el -0.4852 g -0.0098
+XC pbe0 el -0.4855 g -0.0101
+XC bhandhlyp el -0.4867 g -0.0113

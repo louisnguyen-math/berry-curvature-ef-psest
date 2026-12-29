@@ -1,0 +1,3 @@
+hbar 1.0 max distance PSEST 2.6311, with missing force 0.0310, excited 2.6e-03 last turning point (count,deg): [(6, np.float64(147.22153207901917)), (6, np.float64(-90.0511975848781)), (6, np.float64(147.2050456828979))]
+hbar 0.5 max distance PSEST 1.6291, with missing force 0.0077, excited 6.0e-04 last turning point (count,deg): [(6, np.float64(163.5691603850809)), (6, np.float64(-134.7075481840103)), (6, np.float64(163.56693594115168))]
+hbar 0.25 max distance PSEST 0.8575, with missing force 0.0019, excited 1.5e-04 last turning point (count,deg): [(6, np.float64(171.7792866623334)), (6, np.float64(-157.31331402135208)), (6, np.float64(171.7790047616194))]

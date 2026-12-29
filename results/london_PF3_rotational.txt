@@ -1,0 +1,2 @@
+ROT cc-pvtz HF nuc 0.4772 el -0.5135 g_par -0.0364 9 s
+ROT aug-cc-pvtz HF nuc 0.4772 el -0.5152 g_par -0.0380 35 s

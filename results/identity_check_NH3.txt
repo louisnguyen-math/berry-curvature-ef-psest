@@ -1,0 +1,1 @@
+per unit field: B -0.05115 | da 0.00586 lag -0.11946 curl(direct) 0.06213 sum -0.05147

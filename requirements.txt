@@ -1,0 +1,9 @@
+geometric==1.1.1
+matplotlib==3.11.2
+numpy==2.5.3
+pillow==13.0.0.post1
+pyscf==2.15.1
+pyscf-properties==0.1.0
+pyvista==0.49.3
+scipy==1.18.1
+sympy==1.14.0

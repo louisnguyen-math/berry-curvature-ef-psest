@@ -1,0 +1,7 @@
+#### NH3 {'N': '15N'} d:cc-pvdz method HF origin x 0.0 frequencies [1121. 1791. 1791. 3682. 3796. 3796.]
+geometry (A): [[-0.0, 0.0, 0.0607], [0.0, 0.931, -0.3014], [0.8063, -0.4655, -0.3014], [-0.8063, -0.4655, -0.3014]]
+nao 134 E -56.216726 t 13 s
+NH3 1791 cm-1 zeta +0.2317 nuclei +1.1302 electrons -0.1958  g exact +0.9344   t 52 s
+    width 0.10: da +4.3244 lag -0.4211 curl -4.0988 | sum -0.1955 vs exact electrons -0.1958, closure error +0.0004 | g PS +5.4546  missing(exact-da) -4.5202
+    width 0.20: da +0.0322 lag -0.4854 curl +0.2556 | sum -0.1975 vs exact electrons -0.1958, closure error -0.0017 | g PS +1.1624  missing(exact-da) -0.2281
+    width 0.30: da -1.4146 lag -0.4355 curl +1.6528 | sum -0.1972 vs exact electrons -0.1958, closure error -0.0014 | g PS -0.2844  missing(exact-da) +1.2187

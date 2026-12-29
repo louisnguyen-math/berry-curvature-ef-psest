@@ -1,0 +1,2 @@
+with the missing force   lines R(0)-R(4) [0.459 0.423 0.411 0.405 0.401] mean 0.420  Eq. (31) [0.459 0.423 0.411 0.405 0.401]  measured mean 0.44
+published Gamma alone    lines R(0)-R(4) [-0.572 -0.35  -0.277 -0.24  -0.218] mean -0.331  Eq. (31) [-0.572 -0.35  -0.277 -0.24  -0.218]  measured mean 0.44

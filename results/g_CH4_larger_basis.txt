@@ -1,0 +1,11 @@
+#### CH4 None d:cc-pvtz method HF origin x 0.0 frequencies [1454. 1454. 1454. 1666. 1666. 3148. 3246. 3246. 3246.]
+geometry (A): [[-0.0, -0.0, 0.0], [0.6248, 0.6248, 0.6248], [0.6248, -0.6248, -0.6248], [-0.6248, 0.6248, -0.6248], [-0.6248, -0.6248, 0.6248]]
+nao 218 E -40.214853 t 37 s
+CH4 1454 cm-1 zeta +0.4469 nuclei +0.8233 electrons -0.1835  g exact +0.6399   t 186 s
+    width 0.10: da -7.2287 lag +0.1146 curl +6.9272 | sum -0.1869 vs exact electrons -0.1835, closure error -0.0035 | g PS -6.4053  missing(exact-da) +7.0452
+    width 0.20: da -2.4911 lag +0.0616 curl +2.2458 | sum -0.1837 vs exact electrons -0.1835, closure error -0.0002 | g PS -1.6677  missing(exact-da) +2.3076
+    width 0.30: da -0.9790 lag -0.0373 curl +0.8329 | sum -0.1833 vs exact electrons -0.1835, closure error +0.0001 | g PS -0.1556  missing(exact-da) +0.7955
+CH4 3246 cm-1 zeta +0.0531 nuclei +0.1334 electrons -0.3376  g exact -0.2042   t 357 s
+    width 0.10: da +22.9305 lag -1.9135 curl -21.3880 | sum -0.3711 vs exact electrons -0.3376, closure error -0.0335 | g PS +23.0638  missing(exact-da) -23.2681
+    width 0.20: da -4.5425 lag -1.8294 curl +6.0423 | sum -0.3296 vs exact electrons -0.3376, closure error +0.0080 | g PS -4.4091  missing(exact-da) +4.2049
+    width 0.30: da -4.5065 lag -1.8024 curl +5.9736 | sum -0.3353 vs exact electrons -0.3376, closure error +0.0023 | g PS -4.3731  missing(exact-da) +4.1689

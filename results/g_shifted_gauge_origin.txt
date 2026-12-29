@@ -1,0 +1,11 @@
+#### CH4 None d:cc-pvdz method HF origin x 1.0 frequencies [1454. 1454. 1454. 1666. 1666. 3148. 3246. 3246. 3246.]
+geometry (A): [[-0.0, 0.0, 0.0], [0.6248, 0.6248, 0.6248], [0.6248, -0.6248, -0.6248], [-0.6248, 0.6248, -0.6248], [-0.6248, -0.6248, 0.6248]]
+nao 155 E -40.208619 t 21 s
+CH4 1454 cm-1 zeta +0.4469 nuclei +0.8233 electrons -0.1852  g exact +0.6382   t 52 s
+    width 0.20: da -2.4901 lag +0.1104 curl +2.1922 | sum -0.1875 vs exact electrons -0.1852, closure error -0.0023 | g PS -1.6667  missing(exact-da) +2.3049
+CH4 3246 cm-1 zeta +0.0531 nuclei +0.1334 electrons -0.3347  g exact -0.2013   t 87 s
+    width 0.20: da -4.5042 lag -1.7804 curl +5.9184 | sum -0.3662 vs exact electrons -0.3347, closure error -0.0315 | g PS -4.3708  missing(exact-da) +4.1695
+#### PF3 None d:cc-pvdz method HF origin x 1.0 frequencies [381. 381. 534. 942. 942. 979.]
+geometry (A): [[-0.0, 0.0, 0.4988], [1.3418, 0.0, -0.2711], [-0.6709, 1.1621, -0.2711], [-0.6709, -1.1621, -0.2711]]
+nao 271 E -639.242848 t 154 s
+PF3 381 cm-1 zeta +0.6315 nuclei +0.4754 electrons -0.4859  g exact -0.0106   t 260 s

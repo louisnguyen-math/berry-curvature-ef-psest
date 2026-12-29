@@ -1,0 +1,5 @@
+#### PF3 None d:cc-pvtz method HF origin x 0.0 frequencies [381. 381. 534. 942. 942. 979.]
+geometry (A): [[-0.0, 0.0, 0.4988], [1.3418, -0.0, -0.2711], [-0.6709, 1.1621, -0.2711], [-0.6709, -1.1621, -0.2711]]
+nao 363 E -639.324008 t 256 s
+PF3 381 cm-1 zeta +0.6315 nuclei +0.4754 electrons -0.4894  g exact -0.0141   t 726 s
+    width 0.20: da -0.2625 lag -0.0200 curl -0.2008 | sum -0.4832 vs exact electrons -0.4894, closure error +0.0062 | g PS +0.2129  missing(exact-da) -0.2269

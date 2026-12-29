@@ -1,0 +1,8 @@
+g_par(e) -0.0338
+freq [381.1 381.1 533.8 941.8 941.8 978.7] pair [0, 1] N 462
+harmonic, linear moment                                      <pi> -0.6315  g=M/pi -0.0135  
+harmonic, cubic moment                                       <pi> -0.6315  g=M/pi -0.0134  
+harmonic, cubic moment, rotation                             <pi> -0.6315  g=M/pi -0.0132  
+V3+V4, linear moment fund 379.2 split -0.004 wt 0.99         <pi> 0.6297  g=M/pi -0.0135  
+V3+V4, cubic moment fund 379.2 split -0.004 wt 0.99          <pi> 0.6297  g=M/pi -0.0141  
+V3+V4, cubic moment, rotation fund 379.2 split -0.004 wt 0.99 <pi> 0.6297  g=M/pi -0.0139  

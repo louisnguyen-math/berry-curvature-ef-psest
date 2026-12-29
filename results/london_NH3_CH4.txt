@@ -1,0 +1,4 @@
+sum rule -0.9999916523517349
+NH3 aug-cc-pvtz HF mode 1791 zeta 0.2317 nuclei 1.1302 electrons -0.2063 (raw -0.2063)  g 0.9239  32 s
+sum rule -0.9999940224122048
+CH4 aug-cc-pvtz HF mode 1454 zeta 0.4469 nuclei 0.8233 electrons -0.1820 (raw -0.1820)  g 0.6414  65 s

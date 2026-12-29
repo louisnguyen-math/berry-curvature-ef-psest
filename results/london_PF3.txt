@@ -1,0 +1,4 @@
+sum rule -0.9999770880916433
+PF3 cc-pvdz HF mode 381 zeta 0.6315 nuclei 0.4754 electrons -0.4888 (raw -0.4888)  g -0.0134  9 s
+PF3 cc-pvtz HF mode 381 zeta 0.6315 nuclei 0.4754 electrons -0.4909 (raw -0.4909)  g -0.0155  34 s
+PF3 aug-cc-pvtz HF mode 381 zeta 0.6315 nuclei 0.4754 electrons -0.4904 (raw -0.4904)  g -0.0151  168 s
